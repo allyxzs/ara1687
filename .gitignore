@@ -1,0 +1,6 @@
+target/
+__pycache__/
+bin/.ara*-bin
+*.pyc
+node_modules/
+.grafico.before

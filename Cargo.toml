@@ -1,0 +1,14 @@
+[package]
+name = "ara1687"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1687 Fusion and Fission Lab - local trilingual agent, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1687"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1687"
+path = "src/main.rs"

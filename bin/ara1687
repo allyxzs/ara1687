@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+BIN="$ROOT/target/debug/ara1687"
+if [ ! -x "$BIN" ] || [ -n "$(find "$ROOT/src" -name '*.rs' -newer "$BIN" -print -quit)" ]; then
+  (cd "$ROOT" && cargo build --quiet)
+fi
+exec "$BIN" "$@"
